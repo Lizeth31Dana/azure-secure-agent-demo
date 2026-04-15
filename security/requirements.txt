@@ -1,0 +1,3 @@
+requests==2.32.3
+pyrit
+# garak se instala por separado si quieres ejecutarlo localmente con pip install garak
